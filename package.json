@@ -1,0 +1,16 @@
+{
+  "name": "mindvault",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm --workspace frontend run dev",
+    "build": "npm --workspace frontend run build",
+    "test": "npm --workspace contracts test"
+  },
+  "dependencies": {
+    "zod": "^4.3.6"
+  }
+}

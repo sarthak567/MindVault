@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/ipfs/upload/route": "/api/ipfs/upload",
+  "/insights/page": "/insights",
+  "/vault/page": "/vault",
+  "/page": "/",
+  "/settings/page": "/settings",
+  "/circles/page": "/circles"
+}

@@ -1,0 +1,35 @@
+{
+  "chainId": "11155111",
+  "contracts": {
+    "VaultRegistry": {
+      "address": "0xC3502169236B0C7F054443C97738BBe9EF62F399"
+    },
+    "TherapistRegistry": {
+      "address": "0xa3824F43b28690d14f5F8D92aFA1588308D0f985"
+    },
+    "SafetySettingsRegistry": {
+      "address": "0x6091d759D0Be1aAE733900c650567383C30c68bD"
+    },
+    "TherapistDisclosureBoard": {
+      "address": "0xF33cd1583afB4EA228cdb9abF93319B81FAE7463"
+    },
+    "MessageStore": {
+      "address": "0xb829D2097b2C41B6Dc42181bd176B91D99CD648f"
+    },
+    "InsightStore": {
+      "address": "0x019E2b50d659c49a1d3f732aB686ceE0Cf3EEb7A"
+    },
+    "ConfidentialInsights": {
+      "address": "0x8877d1143bd7a79f28853861E57B96126349fA88"
+    },
+    "CircleManager": {
+      "address": "0x235986f8e61B84A88f501a0CD313702b7B66B010"
+    },
+    "FundingEscrow": {
+      "address": "0xc34d717E1167bB45dBeA489D7A5D6241EbDa8a62"
+    },
+    "RecoveryBadge": {
+      "address": "0x683D2E55997b527a2DD4dCC25612a71813a93e9D"
+    }
+  }
+}
